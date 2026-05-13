@@ -1,0 +1,264 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+    <title>Nishanth R</title>
+    <link rel="stylesheet" href="new.css">
+    <!-- Font Awesome 6 -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
+    <!-- AOS Animation Library -->
+    <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet">
+    <style>
+        /* Additional inline styles for form status animations */
+        .form-status {
+            transition: all 0.3s ease;
+            animation: fadeInUp 0.3s ease;
+        }
+        @keyframes fadeInUp {
+            from {
+                opacity: 0;
+                transform: translateY(10px);
+            }
+            to {
+                opacity: 1;
+                transform: translateY(0);
+            }
+        }
+        .btn:disabled {
+            opacity: 0.7;
+            cursor: not-allowed;
+        }
+    </style>
+</head>
+<body>
+
+    <!-- Matrix Code Rain Canvas Background -->
+    <canvas id="matrixCanvas"></canvas>
+    
+    <!-- VS Code Floating Code Elements -->
+    <div class="code-float code-float-1">
+        <pre><span class="keyword">function</span> <span class="function">initPortfolio</span>() {
+    <span class="keyword">return</span> <span class="string">"Nishanth R"</span>;
+}</pre>
+    </div>
+    <div class="code-float code-float-2">
+        <pre><span class="keyword">import</span> { skills } <span class="keyword">from</span> <span class="string">'./tech'</span>;
+<span class="keyword">const</span> dev = <span class="function">new</span> <span class="function">Developer</span>(skills);</pre>
+    </div>
+    <div class="code-float code-float-3">
+        <pre>&lt;<span class="tag">div</span> <span class="attr">class</span>=<span class="string">"cyberpunk"</span>&gt;
+    &lt;<span class="tag">h1</span>&gt;Hello World&lt;/<span class="tag">h1</span>&gt;
+&lt;/<span class="tag">div</span>&gt;</pre>
+    </div>
+    <div class="code-float code-float-4">
+        <pre>npm <span class="keyword">run</span> build:portfolio
+✅ <span class="string">Compiled successfully</span></pre>
+    </div>
+    <div class="code-float code-float-5">
+        <pre><span class="comment">// AI-powered predictions</span>
+model.<span class="function">predict</span>(solarData);</pre>
+    </div>
+
+    <!-- Navigation Bar -->
+    <nav class="navbar">
+        <div class="container nav-container">
+            <div class="logo">NR<span class="neon-dot">_</span></div>
+            <ul class="nav-links">
+                <li><a href="#home" class="nav-link">HOME</a></li>
+                <li><a href="#about" class="nav-link">ABOUT</a></li>
+                <li><a href="#skills" class="nav-link">SKILLS</a></li>
+                <li><a href="#projects" class="nav-link">PROJECTS</a></li>
+                <li><a href="#internship" class="nav-link">INTERNSHIP</a></li>
+                <li><a href="#education" class="nav-link">EDUCATION</a></li>
+                <li><a href="#contact" class="nav-link">CONTACT</a></li>
+            </ul>
+            <div class="mobile-toggle">
+                <i class="fas fa-bars"></i>
+            </div>
+        </div>
+    </nav>
+
+    <main>
+        <!-- Hero Section -->
+        <section id="home" class="section hero">
+            <div class="container hero-content" data-aos="fade-up" data-aos-duration="1000">
+                <p class="hero-greeting">// ASPIRING FULL-STACK & AI ENTHUSIAST</p>
+                <h1 class="hero-title">
+                    <span class="neon-text">NISHANTH R</span>
+                </h1>
+                <div class="hero-typing">
+                    <span id="typed-text"></span><span class="cursor">|</span>
+                </div>
+                <p class="hero-desc">Python • Angular • SQL • Power BI | Building intelligent, scalable systems</p>
+                <div class="hero-buttons">
+                    <button id="contactMeBtn" class="btn btn-primary"><i class="fas fa-comment-dots"></i> Contact Me</button>
+                    <button id="downloadResumeBtn" class="btn btn-secondary"><i class="fas fa-download"></i> Download Resume</button>
+                </div>
+            </div>
+            <div class="scroll-hint" data-aos="fade-up" data-aos-delay="300">
+                <span>SCROLL DOWN</span>
+                <i class="fas fa-chevron-down"></i>
+            </div>
+        </section>
+
+        <!-- About Section -->
+        <section id="about" class="section">
+            <div class="container">
+                <h2 class="section-title" data-aos="fade-right"><span class="title-accent">&lt;</span> ABOUT ME <span class="title-accent">/&gt;</span></h2>
+                <div class="about-card" data-aos="flip-up" data-aos-duration="800">
+                    <div class="about-flex">
+                        <div class="about-avatar">
+                            <img src="Nishanth_B.tech.jpg" alt="Nishanth Profile" class="profile-img" id="profileImg">
+                        </div>
+                        <div class="about-text">
+                            <p>I'm <strong class="neon-cyan">Nishanth R</strong>, an innovative IT professional with deep expertise in full-stack development and data analytics. Currently pursuing B.Tech in Information Technology at SRM Valliammai Engineering College, I blend creative problem-solving with robust engineering. My passion lies in translating complex data into actionable insights and building web platforms that feel futuristic yet intuitive.</p>
+                            <p>Over the years, I've contributed to logistics tech, AI-driven HR systems, and space weather predictive models. I thrive in high-impact environments where code meets real-world change. Ready to bring my skills in Angular, Python, and AI/ML to pioneering projects.</p>
+                            <div class="about-stats">
+                                <div><i class="fas fa-code"></i> Full-Stack Dev</div>
+                                <div><i class="fas fa-chart-line"></i> Data Analytics</div>
+                                <div><i class="fas fa-brain"></i> AI Enthusiast</div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Skills Section -->
+        <section id="skills" class="section">
+            <div class="container">
+                <h2 class="section-title" data-aos="fade-left"><span class="title-accent">[</span> TECH SKILLS <span class="title-accent">]</span></h2>
+                <div class="skills-grid">
+                    <div class="skill-card" data-aos="zoom-in" data-aos-delay="0"><i class="fab fa-python"></i><h3>Python</h3><div class="skill-level">Advanced (Flask, AI)</div></div>
+                    <div class="skill-card" data-aos="zoom-in" data-aos-delay="50"><i class="fab fa-js"></i><h3>JavaScript</h3><div class="skill-level">Intermediate+ ES6</div></div>
+                    <div class="skill-card" data-aos="zoom-in" data-aos-delay="100"><i class="fas fa-database"></i><h3>SQL</h3><div class="skill-level">Advanced Queries</div></div>
+                    <div class="skill-card" data-aos="zoom-in" data-aos-delay="150"><i class="fab fa-html5"></i><h3>HTML5/CSS3</h3><div class="skill-level">Responsive Design</div></div>
+                    <div class="skill-card" data-aos="zoom-in" data-aos-delay="200"><i class="fab fa-angular"></i><h3>Angular</h3><div class="skill-level">Components, Services</div></div>
+                    <div class="skill-card" data-aos="zoom-in" data-aos-delay="250"><i class="fas fa-chart-pie"></i><h3>Power BI</h3><div class="skill-level">Dashboards & Reports</div></div>
+                    <div class="skill-card" data-aos="zoom-in" data-aos-delay="300"><i class="fas fa-cloud-upload-alt"></i><h3>RESTful APIs</h3><div class="skill-level">Integration & Dev</div></div>
+                    <div class="skill-card" data-aos="zoom-in" data-aos-delay="350"><i class="fas fa-microchip"></i><h3>AI/ML Basics</h3><div class="skill-level">Predictive Models</div></div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Projects Section -->
+        <section id="projects" class="section">
+            <div class="container">
+                <h2 class="section-title" data-aos="fade-up"><span class="title-accent">{</span> PROJECTS <span class="title-accent">}</span></h2>
+                <div class="projects-grid">
+                    <div class="project-card" data-aos="flip-left" data-aos-duration="600">
+                        <div class="project-icon"><i class="fas fa-ship"></i></div>
+                        <h3>SHIPTRACK - Logistics Management System</h3>
+                        <p>A comprehensive logistics solution enabling real-time order creation, live shipment tracking, and advanced analytics reporting. Integrated a role-based dashboard for admins and clients. Built responsive UIs with Angular and connected backend services via secure REST APIs. The system reduces delivery discrepancies by 30% through automated alerts and route optimization modules. Includes shipment history and exportable reports with Power BI integration.</p>
+                        <div class="project-tech">Python (Flask) | Angular | SQL | RESTful APIs | HTML/CSS</div>
+                    </div>
+                    <div class="project-card" data-aos="flip-left" data-aos-duration="600" data-aos-delay="100">
+                        <div class="project-icon"><i class="fas fa-sun-space"></i></div>
+                        <h3>AI-Based Space Weather Prediction System</h3>
+                        <p>Engineered an intelligent platform to forecast solar storms, flares, and geomagnetic disturbances by analyzing satellite solar data with AI models. Implements real-time alert systems that notify space agencies and satellite operators to take preventive actions, avoiding multi-million dollar damages. The system uses OpenCV for imaging data and Flask for API endpoints, achieving 87% prediction accuracy for major solar events. Includes data visualization dashboards for trend analysis.</p>
+                        <div class="project-tech">Python | Flask | OpenCV | PIL | JavaScript | HTML/CSS</div>
+                    </div>
+                    <div class="project-card" data-aos="flip-left" data-aos-duration="600" data-aos-delay="200">
+                        <div class="project-icon"><i class="fas fa-robot"></i></div>
+                        <h3>HIREX - AI HR Automation Platform</h3>
+                        <p>An end-to-end recruitment ecosystem that automates resume screening, technical test evaluation, and initial interview analysis using machine learning algorithms. Generates data-rich candidate reports and ranking systems to minimize manual HR effort. The platform reduced average hiring time by 55% in test deployments. Built with Flask backend, SQL for candidate data storage, and dynamic frontend dashboards for recruiters to track hiring metrics.</p>
+                        <div class="project-tech">Python/Flask | AI/ML (scikit-learn) | SQL | HTML/CSS/JS</div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Internship Section -->
+        <section id="internship" class="section">
+            <div class="container">
+                <h2 class="section-title" data-aos="fade-right"><span class="title-accent">(</span> INTERNSHIP <span class="title-accent">)</span></h2>
+                <div class="internship-card" data-aos="zoom-in-right" data-aos-duration="700">
+                    <div class="intern-header">
+                        <i class="fas fa-briefcase"></i>
+                        <div><h3>Full Stack Developer Intern</h3><span class="intern-company">FEMTOSOFT TECHNOLOGIES, CHENNAI</span></div>
+                        <span class="intern-date">JUNE 2025</span>
+                    </div>
+                    <p>At Femtosoft, I played a pivotal role in architecting a high-performance logistics management system (SHIPTRACK) used by internal teams. Developed robust order creation workflows, shipment tracking with real-time status updates, and dynamic reporting dashboards. Built responsive Angular frontend components and integrated them with RESTful APIs developed in Python Flask. Optimized SQL queries reducing latency by 20%. Worked closely with cross-functional teams to deliver features on time and gained hands-on experience in agile methodology, code reviews, and deployment pipelines. Recognized for outstanding contribution to the project's early delivery.</p>
+                    <div class="intern-tags">Angular · Flask · REST API Development · SQL Optimization · Git · Agile</div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Education Section -->
+        <section id="education" class="section">
+            <div class="container">
+                <h2 class="section-title" data-aos="fade-left"><span class="title-accent">|</span> EDUCATION <span class="title-accent">|</span></h2>
+                <div class="edu-timeline">
+                    <div class="edu-item" data-aos="fade-right" data-aos-duration="600">
+                        <div class="edu-badge"><i class="fas fa-graduation-cap"></i></div>
+                        <div class="edu-details">
+                            <h3>B.Tech in Information Technology</h3>
+                            <p>SRM Valliammai Engineering College, Kattankulathur</p>
+                            <span>2022 – 2026 (Ongoing)</span>
+                            <div class="edu-grade">CGPA: 7.91 (up to 7th Semester)</div>
+                            <div class="edu-highlights">Relevant Courses: Data Structures, Web Dev, AI Fundamentals, DBMS, Cloud Computing</div>
+                        </div>
+                    </div>
+                    <div class="edu-item" data-aos="fade-right" data-aos-duration="600" data-aos-delay="100">
+                        <div class="edu-badge"><i class="fas fa-school"></i></div>
+                        <div class="edu-details">
+                            <h3>Higher Secondary (HSC)</h3>
+                            <p>Senthil Matric HR. Sec. School, Dharmapuri</p>
+                            <span>2020 – 2021</span>
+                            <div class="edu-grade">Percentage: 86.17%</div>
+                            <div class="edu-highlights">Mathematics, Computer Science, Physics with distinction</div>
+                        </div>
+                    </div>
+                    <div class="edu-item" data-aos="fade-right" data-aos-duration="600" data-aos-delay="200">
+                        <div class="edu-badge"><i class="fas fa-book-open"></i></div>
+                        <div class="edu-details">
+                            <h3>SSLC (Class X)</h3>
+                            <p>Sri Vijay Vidyalaya Matric HR. Sec. School, Dharmapuri</p>
+                            <span>2018 – 2019</span>
+                            <div class="edu-grade">Percentage: 80.6%</div>
+                            <div class="edu-highlights">Foundation in Science & Mathematics with Computer Science</div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Contact Section - IMPORTANT: name attributes must match EmailJS template -->
+        <section id="contact" class="section">
+            <div class="container">
+                <h2 class="section-title" data-aos="flip-up"><span class="title-accent">@</span> CONTACT <span class="title-accent">.</span></h2>
+                <div class="contact-grid">
+                    <div class="contact-info" data-aos="fade-up">
+                        <div class="contact-item"><i class="fas fa-phone-alt"></i> <span>+91 9345571428</span></div>
+                        <div class="contact-item"><i class="fas fa-envelope"></i> <span>nishanth8875@gmail.com</span></div>
+                        <div class="contact-item"><i class="fas fa-map-marker-alt"></i> <span>Guduvanchery, Chennai - 603202</span></div>
+                        <div class="contact-social">
+                            <a href="https://linkedin.com/in/nishanth-r-9a32a2275" target="_blank"><i class="fab fa-linkedin"></i> LinkedIn</a>
+                            <a href="https://github.com/nishanth-fr" target="_blank"><i class="fab fa-github"></i> GitHub</a>
+                        </div>
+                    </div>
+                    <!-- IMPORTANT: name attributes match EmailJS template variables -->
+                    <form id="contactForm" class="contact-form" data-aos="fade-up" data-aos-delay="200">
+                        <input type="text" name="from_name" placeholder="Your Name" required>
+                        <input type="email" name="from_email" placeholder="Your Email" required>
+                        <textarea name="message" rows="4" placeholder="Send a message... I'll reply with neon speed ⚡" required></textarea>
+                        <button type="submit" class="btn btn-primary"><i class="fas fa-paper-plane"></i> Transmit Message</button>
+                    </form>
+                </div>
+            </div>
+        </section>
+
+        <footer>
+            <div class="container footer-content">
+                <p>© 2025 NISHANTH R | Built with futuristic vision · Let's innovate</p>
+            </div>
+        </footer>
+    </main>
+
+    <!-- Scripts -->
+    <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+    <script type="text/javascript" src="https://cdn.jsdelivr.net/npm/@emailjs/browser@4/dist/email.min.js"></script>
+    <script src="new.js"></script>
+</body>
+</html>
