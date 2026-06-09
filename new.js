@@ -141,7 +141,7 @@ const downloadBtn = document.getElementById('downloadResumeBtn');
 if (downloadBtn) {
     downloadBtn.addEventListener('click', () => {
         // Change 'Nishanth_Resume.pdf' to your actual filename
-        const resumeFileName = 'Nishanth_Resume.pdf';
+        const resumeFileName = 'resume.pdf';
         
         // Create download link
         const link = document.createElement('a');
